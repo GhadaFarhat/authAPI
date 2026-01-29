@@ -1,0 +1,32 @@
+{
+  "name": "authapi",
+  "version": "1.0.0",
+  "description": "authApi & management app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GhadaFarhat"
+  },
+  "license": "ISC",
+  "author": "ghada farhat",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.2.0",
+    "@prisma/client": "^5.22.0",
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^3.0.3",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.16.3",
+    "prisma": "^5.22.0",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
